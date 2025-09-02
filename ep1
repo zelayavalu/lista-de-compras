@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de compras</title>
+</head>
+<body>
+  <h1>Lista de compras</h1>
+  <ul>
+    <li>Leche</li>
+    <li>Pan</li>
+    <li>Huevos</li>
+    <li>Arroz</li>
+    <li>Tomates</li>
+  </ul>
+
+  <h2>Receta: Torta casera</h2>
+  <ol>
+    <li>Cortar los ingredientes</li>
+    <li>Mezclar bien</li>
+    <li>Hornear durante 40 minutos</li>
+  </ol>
+</body>
+</html>
